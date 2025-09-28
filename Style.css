@@ -1,0 +1,43 @@
+*{
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+}
+body {
+	background: darkred;
+	margin: auto;
+	padding: 0px;
+
+}
+
+
+#container {
+	color: white;
+}
+
+header {
+	margin: auto;
+	padding: 10px;
+	background: hotpink;
+	text-align: center;
+
+}
+
+.menu {
+	background: darkgreen;
+	margin: auto;
+	padding: 20px;
+	width: 100%;
+}
+
+.menu {
+	color: white;
+}
+
+ul li {
+	display: inline-block;
+}
+
+.content {
+	text-align: center;
+}
